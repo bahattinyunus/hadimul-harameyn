@@ -561,3 +561,7 @@ Bu proje **[MIT Lisansı](LICENSE)** altında açık kaynaklı olarak yayımlanm
 Hâdimü'l-Haremeyni'ş-Şerîfeyn :: Mekke ve Medine'nin Hizmetkârı
 1512 — Yavuz Sultan Selim — 1520
 ```
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
